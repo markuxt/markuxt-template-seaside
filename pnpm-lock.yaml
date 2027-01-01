@@ -12,8 +12,8 @@ importers:
         specifier: ^1.4.2
         version: 1.4.2(vue@3.5.46(typescript@5.9.3))
       '@markuxt/markuxt':
-        specifier: ^0.1.45
-        version: 0.1.45(b2adec90a6727a9f5188ad5c3dd6f6ca)
+        specifier: ^0.1.46
+        version: 0.1.46(b2adec90a6727a9f5188ad5c3dd6f6ca)
       '@nuxt/content':
         specifier: ^2.13.4
         version: 2.13.4(db0@0.3.4)(ioredis@5.11.1)(magicast@0.5.5)(nuxt@4.7.0(807535c53e4838ba7f42283fb8954467))(srvx@1.0.8)(vue@3.5.46(typescript@5.9.3))
@@ -894,8 +894,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@markuxt/markuxt@0.1.45':
-    resolution: {integrity: sha512-Sg65zcEafoVG92MDFhmsTGH8OG++ekkssfIwjKYds7Q1Y+KU1BnchkwdyKbNcK+F2dq+9la4Vvg/cL7xYkk7Yw==}
+  '@markuxt/markuxt@0.1.46':
+    resolution: {integrity: sha512-Ws3nxDpVCIb3XS9kPxYY2C/MdBh3BQ9XgmR6oUFDLExlGDCprogw+EudUuiV71aYiLDo2QfuAfpieRH+w0mBmg==}
 
   '@mermaid-js/parser@1.1.1':
     resolution: {integrity: sha512-VuHdsYMK1bT6X2JbcAaWAhugTRvRBRyuZgd+c22swUeI9g/ntaxF7CY7dYarhZovofCbUNO0G7JesfmNtjYOCw==}
@@ -4874,6 +4874,9 @@ packages:
   unist-util-is@6.0.1:
     resolution: {integrity: sha512-LsiILbtBETkDz8I9p1dQ0uyRUWuaQzd/cuEeS1hoRSyW5E5XGmTzlwY1OrNzzakGowI9Dr/I8HVaw4hTtnxy8g==}
 
+  unist-util-is@6.0.2:
+    resolution: {integrity: sha512-HVCAXUlyOkFxf2ep5B0ynE6lrmMpC0KJnlmc2tbmFnDyVRJF27n9LObAN+7IBI9ku+7vgiYwBOnp0666gH5RnA==}
+
   unist-util-position@5.0.0:
     resolution: {integrity: sha512-fucsC7HjXvkB5R3kTCO7kUjRdrS0BJt3M/FPxmHMBOm8JQi2BsHAHFsy27E0EolP8rp0NzXsJ+jNPyDWvOJZPA==}
 
@@ -6184,7 +6187,7 @@ snapshots:
       - encoding
       - supports-color
 
-  '@markuxt/markuxt@0.1.45(b2adec90a6727a9f5188ad5c3dd6f6ca)':
+  '@markuxt/markuxt@0.1.46(b2adec90a6727a9f5188ad5c3dd6f6ca)':
     dependencies:
       '@icon-park/vue-next': 1.4.2(vue@3.5.46(typescript@5.9.3))
       '@nuxt/content': 2.13.4(db0@0.3.4)(ioredis@5.11.1)(magicast@0.5.5)(nuxt@4.7.0(807535c53e4838ba7f42283fb8954467))(srvx@1.0.8)(vue@3.5.46(typescript@5.9.3))
@@ -9536,7 +9539,7 @@ snapshots:
     dependencies:
       '@types/mdast': 4.0.4
       escape-string-regexp: 5.0.0
-      unist-util-is: 6.0.1
+      unist-util-is: 6.0.2
       unist-util-visit-parents: 6.1.0
 
   mdast-util-from-markdown@2.0.3:
@@ -9628,7 +9631,7 @@ snapshots:
   mdast-util-phrasing@4.1.0:
     dependencies:
       '@types/mdast': 4.0.4
-      unist-util-is: 6.0.1
+      unist-util-is: 6.0.2
 
   mdast-util-to-hast@13.2.1:
     dependencies:
@@ -11262,6 +11265,10 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
 
+  unist-util-is@6.0.2:
+    dependencies:
+      '@types/unist': 3.0.3
+
   unist-util-position@5.0.0:
     dependencies:
       '@types/unist': 3.0.3
@@ -11283,12 +11290,12 @@ snapshots:
   unist-util-visit-parents@6.1.0:
     dependencies:
       '@types/unist': 3.0.3
-      unist-util-is: 6.0.1
+      unist-util-is: 6.0.2
 
   unist-util-visit@5.1.0:
     dependencies:
       '@types/unist': 3.0.3
-      unist-util-is: 6.0.1
+      unist-util-is: 6.0.2
       unist-util-visit-parents: 6.1.0
 
   unplugin-utils@0.3.1:
